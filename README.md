@@ -27,7 +27,3 @@ I am a Junior Frontend Vibe Code Engineer specializing in building immersive, lo
 - 🎵 [SoundCloud](soundcloud.com/boesackjnr)
 
 ---
-for business enquries: bosackjnr@gmail.com or follow the links.
-
-God Bless!!
-# boesackjnr.github.io | a life @1880ReaLs
