@@ -22,7 +22,7 @@ I am a Junior Frontend Vibe Code Engineer specializing in building immersive, lo
 
 ## 🤝 Let's Connect 🤝 ##
 
-- 📧 [your-email@example.com](mailto:boesackjnr@gmail.com)
+- 📧 [Email](mailto:boesackjnr@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/boesackjnr/)
 - 🎵 [SoundCloud](soundcloud.com/boesackjnr)
 
