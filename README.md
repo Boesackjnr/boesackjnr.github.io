@@ -12,6 +12,6 @@
 
 - 📧 [Email](mailto:boesackjnr@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/boesackjnr/)
-- 🎵 [SoundCloud](soundcloud.com/boesackjnr)
+- 🎵 [SoundCloud](https://soundcloud.com/boesackjnr)
 
 ---
