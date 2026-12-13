@@ -1,8 +1,8 @@
 Delisani Mthethwa (Christopher D)
 
-@boesackjnr @boesackjnrgmaing
-
 🚀 IT Technician, SA House Music Dj, SA Gamer & Audio Producer 🚀
+
+@boesackjnr @boesackjnrgmaing
 
 A motivated and reliable person with strong computer and technical skills. Honest, hardworking, quick to learn, and able to work well both independently and as part of a team. Have hands-on experience with computer and smartphone repairing, refurbishing, and maintenance. Basic IT support, troubleshooting and diagnostics. Able to assist clients with technical issues, committed to professionalism, punctuality, and delivering quality work.
 
