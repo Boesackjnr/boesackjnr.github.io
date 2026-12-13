@@ -1,6 +1,6 @@
 Delisani Mthethwa (Christopher D)
 
-🚀 IT Technician, SA House Music Dj, SA Gamer & Audio Producer 🚀
+IT Technician, SA House Music Dj, SA Gamer & Audio Producer
 
 @boesackjnr @boesackjnrgmaing
 
